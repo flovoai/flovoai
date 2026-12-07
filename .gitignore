@@ -1,0 +1,15 @@
+# Secrets and local settings: never commit these
+.env
+.env.*
+*.pem
+*.key
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Mac and editor clutter
+.DS_Store
+.vscode/
+.idea/
+
+# Local work in progress
+concepts/apple/

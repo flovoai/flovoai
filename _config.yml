@@ -1,0 +1,10 @@
+# GitHub Pages settings.
+# Everything listed here stays in the repo but is NOT published on flovoai.com.
+# (Files and folders starting with "." or "_" are never published anyway.)
+exclude:
+  - concepts/
+  - integrations/
+  - vercel.json
+  - README.md
+  - CLAUDE.md
+  - CLAUDE.local.md
